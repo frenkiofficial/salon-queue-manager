@@ -1,0 +1,19 @@
+<!-- Built by @frenkiofficial — https://github.com/frenkiofficial -->
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salon Queue Manager</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><div><h1>Salon Queue Manager</h1><p>Glow &amp; Co. Salon — see who is waiting, who is in a chair, and give walk-ins an honest wait estimate based on the services ahead of them and the 3 chairs working.</p></div>
+<div class="actions"><button class="primary" id="callNextBtn">Call next client</button><button id="walkInBtn">Add sample walk-in</button><button id="resetBtn">Reset demo</button></div></header>
+<section class="stats">
+<div class="card"><span>Waiting</span><strong id="statWaiting">–</strong></div>
+<div class="card"><span>In chair</span><strong id="statChair">–</strong></div>
+<div class="card"><span>Finished today</span><strong id="statDone">–</strong></div>
+<div class="card"><span>Revenue today</span><strong id="statRevenue">–</strong></div>
+<div class="card"><span>Longest estimated wait</span><strong id="statWait">–</strong></div></section>
+<section class="toolbar"><div id="filters"></div><input id="search" type="search" placeholder="Search name, ticket, service, or stylist…"></section>
+<main>
+<section class="panel"><h2>Today's queue</h2><p class="meta" id="listMeta"></p><div id="list"></div></section>
+<section><aside class="panel"><h2 id="detailTitle">Client detail</h2><div id="detail"></div><p id="note" class="note"></p></aside>
+<aside class="panel"><h2>How the wait estimate works</h2><p class="meta">Each service has a real duration — a balayage blocks a chair far longer than a kids cut. A waiting client's estimate adds up the service minutes of everyone in a chair or ahead in line, then divides by the 3 chairs working in parallel.</p></aside></section>
+</main>
+<footer>Built by <a href="https://github.com/frenkiofficial">@frenkiofficial</a></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>
